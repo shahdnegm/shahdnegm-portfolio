@@ -9,7 +9,7 @@ Built an educational mobile robot platform using an **Arduino Nano**, a **motor-
 ## What the prototype photographs show
 
 1. **Assembled hardware:** An Arduino Nano, wired motor driver, motor and wheel assembly, rechargeable battery pack, and illuminated multi-channel infrared tracking sensor board installed on a blue robot chassis. These photographs demonstrate physical assembly and integration; a moving or successful line-following run is not independently documented here.
-2. **Custom PCB:** A black, shaped printed circuit board with footprints and routing for the controller and peripheral connections. The PCB includes visible project/contributor markings, so its design should be credited as collaborative unless individual responsibilities are confirmed.
+2. **Custom PCB:** A black, shaped printed circuit board with footprints and routing for the controller and peripheral connections.
 
 ## Engineering topics
 
@@ -26,10 +26,6 @@ Two original hardware photographs were provided for portfolio use. The photos ar
 - `assembled-robot.jpg` — prototype assembly and sensor status LEDs
 - `custom-pcb.jpg` — custom PCB before population
 
-A wiring diagram, firmware, verified test results and specific individual contributions can be added if available. **Do not interpret this overview as evidence of tested speed, tracking accuracy or fully validated autonomy.**
-
-## Attribution
-
-The PCB visible in the photograph contains multiple names/markings. This document does **not** claim exclusive board authorship or sole contribution by Shahd.
+A wiring diagram, firmware and verified test results can be added if available. **Do not interpret this overview as evidence of tested speed, tracking accuracy or fully validated autonomy.**
 
 **Technologies:** Arduino Nano · Embedded electronics · Motor driver · Infrared line-tracking sensors · PCB design · DC motors
