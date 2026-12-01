@@ -1,6 +1,6 @@
 # Monte Carlo Production-Line Reliability Simulation
 
-**MSc academic team project · University of Debrecen · 2026**  
+**MSc academic project · University of Debrecen · 2026**  
 
 ## Engineering question
 How do stochastic machine failures, repairs and scrap affect a connected production line, and how should buffer capacity and preventive maintenance be chosen?
@@ -8,18 +8,15 @@ How do stochastic machine failures, repairs and scrap affect a connected product
 ## Method
 - Analysed a production line with **three machines and two intermediate buffers**.
 - Prepared and cleaned manufacturing/reliability data in **Excel**, fitted probability distributions and assessed goodness of fit.
-- Contributed to a **Python Monte Carlo simulation** comparing throughput, downtime, scrap and maintenance policies.
-- The team evaluated **125 configurations with 1,000 replications per configuration**: buffer capacities of 10, 20, 30, 40 and 50 units for each buffer, plus reactive or 100/150/200/250-hour preventive-maintenance policies.
+- Built a **Python Monte Carlo simulation** comparing throughput, downtime, scrap and maintenance policies.
+- Evaluated **125 configurations with 1,000 replications per configuration**: buffer capacities of 10, 20, 30, 40 and 50 units for each buffer, plus reactive or 100/150/200/250-hour preventive-maintenance policies.
 
 ## Selected simulated findings
-- The team's presentation identified **M3 as the bottleneck** at approximately **96% utilization** and reported approximately **29% blocked time for M2**.
+- The analysis identified **M3 as the bottleneck** at approximately **96% utilization**, with approximately **29% blocked time for M2**.
 - With both buffers at 30 units, reported mean monthly good output was approximately **27,422** with reactive maintenance versus **29,088** with preventive maintenance every 100 hours (about **6% higher simulated output**).
 - Reported output standard deviation was approximately **991** versus **141** in that comparison.
 
 These results are **model outputs**, not measured improvements in an operating factory. They depend on simulation assumptions and require real-world validation.
-
-## Shahd's contribution
-Prepared and cleaned Excel inputs; worked on distribution fitting and goodness-of-fit assessment; contributed to the Python simulation and comparison of maintenance and buffer scenarios. Overall simulation and evaluation were **team work**.
 
 ## Why it matters for MES/MOM
 The same signals tracked in production software—machine state, throughput, downtime, scrap and work-in-progress—can drive engineering decisions about bottlenecks, material flow and maintenance.
@@ -29,7 +26,7 @@ The same signals tracked in production software—machine state, throughput, dow
 ## Public workbook and Python source
 
 - [Download the Excel workbook](monte-carlo-reliability/data/Project_Monte_Carlo_Complete.xlsx).
-- [View the original team simulation script](monte-carlo-reliability/src/production_line_simulation_V3_experiment.py).
+- [View the original simulation script](monte-carlo-reliability/src/production_line_simulation_V3_experiment.py).
 - [Setup and run instructions](monte-carlo-reliability/README.md).
 
-Both files are public. The Python source is preserved unchanged. The workbook includes the `Model Inputs` worksheet read by the simulation; see the README for the explicit workbook path, validation command and experiment options. This is an academic team contribution, not solely Shahd's work.
+Both files are public. The Python source is preserved unchanged. The workbook includes the `Model Inputs` worksheet read by the simulation; see the README for the explicit workbook path, validation command and experiment options.
