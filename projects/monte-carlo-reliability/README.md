@@ -1,6 +1,6 @@
 # Monte Carlo Production-Line Reliability Simulation
 
-MSc academic team project · University of Debrecen · 2026
+MSc academic project · University of Debrecen · 2026
 
 ## Files
 
